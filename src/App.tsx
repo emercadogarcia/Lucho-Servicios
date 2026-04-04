@@ -437,44 +437,50 @@ function App() {
               {
                 icon: Clock,
                 title: "Ahorro de tiempo operativo",
+                color: "blue",
+                // color: "from-blue-500 to-blue-600",
                 description: "Reduce hasta un 50% el tiempo que tu equipo dedica a tareas repetitivas",
-                highlight: "Hasta 50%",
-                color: "blue"
+                highlight: "Hasta 50%"
               },
               {
                 icon: ShieldCheck,
                 title: "Reducción de errores",
+                color: "green",
+                // color: "from-green-500 to-green-600",
                 description: "Elimina los errores humanos en procesos críticos de tu negocio",
-                highlight: "Cero errores",
-                color: "green"
+                highlight: "Cero errores"
               },
               {
                 icon: TrendingUp,
                 title: "Mayor productividad",
+                color: "purple",
                 description: "Tu equipo se enfoca en lo que realmente genera valor",
-                highlight: "3x más",
-                color: "purple"
+                highlight: "3x más"
+                // color: "from-purple-500 to-purple-600"
               },
               {
                 icon: BarChart3,
+                color: "cyan",
+                //color: "from-cyan-500 to-cyan-600",
                 title: "Información en tiempo real",
                 description: "Toma decisiones basadas en datos actualizados al momento",
-                highlight: "24/7",
-                color: "cyan"
+                highlight: "24/7"
               },
               {
                 icon: Rocket,
                 title: "Escalabilidad del negocio",
                 description: "Crece sin necesidad de contratar más personal administrativo",
                 highlight: "Sin límites",
-                color: "orange"
+                // color: "orange"
+                color: "from-orange-500 to-orange-600"
               },
               {
                 icon: Database,
                 title: "Control total",
                 description: "Toda la información de tu negocio centralizada y accesible",
                 highlight: "Un solo lugar",
-                color: "indigo"
+                //color: "indigo"
+                color: "from-indigo-500 to-indigo-600"
               }
             ].map((item, index) => (
               <div
